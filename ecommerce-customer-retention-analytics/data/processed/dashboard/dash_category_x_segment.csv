@@ -1,0 +1,412 @@
+segment,product_category_name,total_revenue,total_orders,unique_customers
+Others,beleza_saude,500481.27999999997,3936,3907
+Others,relogios_presentes,445399.61,2162,2156
+Others,cama_mesa_banho,400404.02,4118,4057
+Others,esporte_lazer,386341.44,3443,3398
+Others,informatica_acessorios,356365.81,3024,2990
+Others,moveis_decoracao,292083.28,2840,2807
+Loyal Customers,beleza_saude,252279.79,1456,1433
+Others,utilidades_domesticas,249939.12,2701,2688
+At Risk,cama_mesa_banho,246684.2,1690,1596
+Loyal Customers,relogios_presentes,245756.09,1202,1187
+Others,cool_stuff,244741.08,1571,1566
+Others,automotivo,240074.51,1794,1786
+At Risk,beleza_saude,229955.76,1123,1064
+At Risk,relogios_presentes,224768.88,741,729
+Champions,relogios_presentes,209887.49,731,683
+Loyal Customers,esporte_lazer,201438.4,1249,1211
+At Risk,informatica_acessorios,200170.44,784,757
+Others,ferramentas_jardim,199668.61,1649,1643
+At Risk,cool_stuff,198770.43,917,914
+Loyal Customers,cama_mesa_banho,198172.07,1485,1437
+At Risk,esporte_lazer,194681.71,1148,1088
+Loyal Customers,informatica_acessorios,182505.72,1189,1152
+Others,brinquedos,181890.99,1716,1712
+Champions,beleza_saude,178246.64,736,692
+Others,bebes,167442.03,1298,1294
+Others,perfumaria,161762.94,1475,1470
+At Risk,moveis_decoracao,151504.66,1024,980
+Others,telefonia,141627.75,2480,2464
+At Risk,brinquedos,135043.49,784,771
+Loyal Customers,moveis_decoracao,129061.01,967,946
+Loyal Customers,automotivo,122585.6,631,617
+Champions,cama_mesa_banho,119979.44,707,638
+Champions,esporte_lazer,118950.51,558,500
+Loyal Customers,utilidades_domesticas,118031.98,770,762
+Others,moveis_escritorio,114438.08,505,503
+At Risk,ferramentas_jardim,111669.63,580,571
+Champions,informatica_acessorios,107018.4,509,477
+At Risk,automotivo,106884.71,441,433
+Champions,utilidades_domesticas,104223.56,556,526
+Loyal Customers,cool_stuff,98991.6,531,528
+Champions,moveis_decoracao,96245.25,561,527
+At Risk,utilidades_domesticas,94345.58,635,622
+Others,pcs,94310.27,73,73
+Others,papelaria,92929.1,1070,1063
+At Risk,perfumaria,92431.94,501,490
+Loyal Customers,bebes,89586.64,440,431
+At Risk,pcs,84482.48,61,60
+Champions,automotivo,80022.99,324,312
+Loyal Customers,brinquedos,77731.76,489,480
+Others,pet_shop,75573.88,692,687
+Others,eletroportateis,73193.44,292,292
+Others,eletronicos,71003.51,1559,1554
+Loyal Customers,perfumaria,70596.84,461,449
+Loyal Customers,ferramentas_jardim,69727.74,426,418
+At Risk,moveis_escritorio,67592.28,336,333
+Others,fashion_bolsas_e_acessorios,66441.0,931,919
+Others,instrumentos_musicais,65237.84,270,270
+At Risk,eletroportateis,62232.63,121,116
+Others,consoles_games,61663.51,529,527
+Champions,ferramentas_jardim,61650.95,253,244
+At Risk,bebes,61267.9,343,336
+Potential Loyalists,beleza_saude,60283.32,965,965
+Loyal Customers,papelaria,59566.01,490,484
+Others,malas_acessorios,55918.840000000004,436,432
+Champions,bebes,54881.16,234,227
+At Risk,telefonia,53774.43,307,299
+Others,construcao_ferramentas_construcao,53617.91,340,340
+Potential Loyalists,cama_mesa_banho,52188.62,824,823
+Champions,cool_stuff,51863.57,239,231
+Others,eletrodomesticos_2,48370.68,96,96
+At Risk,instrumentos_musicais,46926.0,97,96
+Loyal Customers,moveis_escritorio,46243.5,229,228
+Champions,brinquedos,46234.27,205,187
+Loyal Customers,telefonia,44673.25,217,205
+At Risk,pet_shop,43506.96,244,236
+Champions,telefonia,42281.979999999996,151,141
+Champions,perfumaria,41979.89,211,201
+Loyal Customers,pet_shop,41105.590000000004,300,295
+At Risk,consoles_games,39994.28,167,164
+Champions,construcao_ferramentas_construcao,38726.04,121,118
+Potential Loyalists,esporte_lazer,38638.21,631,631
+Champions,moveis_escritorio,38228.73,149,146
+At Risk,malas_acessorios,37699.21,243,241
+Others,casa_construcao,37569.52,193,193
+Loyal Customers,construcao_ferramentas_construcao,37360.64,137,136
+Potential Loyalists,relogios_presentes,36917.2,474,474
+Potential Loyalists,informatica_acessorios,35483.97,594,593
+Others,agro_industria_e_comercio,35483.83,87,86
+Champions,instrumentos_musicais,35201.39,55,53
+Potential Loyalists,utilidades_domesticas,35033.03,659,654
+Champions,pet_shop,34014.04,153,146
+Loyal Customers,eletrodomesticos_2,33732.47,55,54
+Loyal Customers,eletronicos,33637.5,249,245
+Others,eletrodomesticos,33254.29,384,355
+Loyal Customers,instrumentos_musicais,32416.79,108,107
+At Risk,papelaria,32311.56,244,240
+At Risk,fashion_bolsas_e_acessorios,29909.49,229,198
+Potential Loyalists,moveis_decoracao,29631.46,445,440
+Others,moveis_sala,28020.23,166,162
+Loyal Customers,malas_acessorios,26341.37,155,155
+Others,telefonia_fixa,25295.14,106,105
+Potential Loyalists,automotivo,24535.94,441,441
+Loyal Customers,consoles_games,23458.38,96,96
+Lost,esporte_lazer,23246.48,527,527
+Others,audio,23161.7,153,153
+Loyal Customers,eletroportateis,23113.510000000002,80,80
+At Risk,eletronicos,22654.01,128,126
+Lost,cama_mesa_banho,22259.98,471,470
+Lost,moveis_decoracao,22177.69,495,491
+At Risk,casa_conforto,22161.56,127,126
+Champions,eletroportateis,22034.61,45,45
+Others,climatizacao,21602.7,96,96
+Champions,papelaria,20857.47,134,132
+Others,livros_interesse_geral,20262.38,268,265
+Champions,pcs,20086.91,18,18
+Loyal Customers,pcs,19769.98,24,24
+Loyal Customers,eletrodomesticos,19521.13,112,93
+Others,casa_conforto,19141.08,134,134
+Potential Loyalists,bebes,18837.99,307,307
+Loyal Customers,casa_construcao,18637.96,114,113
+Loyal Customers,fashion_bolsas_e_acessorios,18548.95,155,148
+Lost,beleza_saude,18440.99,449,449
+Others,moveis_cozinha_area_de_servico_jantar_e_jardim,18318.84,104,104
+Others,portateis_casa_forno_e_cafe,18125.9,31,31
+At Risk,climatizacao,17844.66,57,56
+Lost,informatica_acessorios,17445.15,448,446
+Lost,utilidades_domesticas,17433.66,437,434
+Loyal Customers,telefonia_fixa,17427.649999999998,27,27
+At Risk,moveis_sala,16850.63,97,96
+Potential Loyalists,brinquedos,16384.43,281,281
+Others,construcao_ferramentas_iluminacao,16211.84,91,91
+Lost,brinquedos,16136.06,343,342
+Loyal Customers,industria_comercio_e_negocios,15809.63,94,93
+Champions,fashion_bolsas_e_acessorios,15804.83,100,87
+Champions,consoles_games,15529.529999999999,42,42
+Potential Loyalists,perfumaria,15039.58,233,233
+Potential Loyalists,ferramentas_jardim,14904.94,253,252
+Loyal Customers,agro_industria_e_comercio,14858.76,37,37
+Potential Loyalists,papelaria,14789.4,241,240
+Lost,ferramentas_jardim,14726.99,295,295
+Potential Loyalists,pet_shop,14678.45,213,213
+Others,construcao_ferramentas_seguranca,14535.65,61,61
+Others,industria_comercio_e_negocios,14535.15,75,75
+Loyal Customers,portateis_casa_forno_e_cafe,14461.89,16,16
+Lost,telefonia,14120.59,512,512
+Champions,eletrodomesticos_2,14032.63,27,26
+Potential Loyalists,telefonia,13558.09,427,427
+Others,market_place,13343.31,137,137
+Champions,casa_construcao,13181.8,76,76
+Champions,eletronicos,13022.52,67,67
+At Risk,eletrodomesticos_2,12894.17,46,39
+Champions,portateis_casa_forno_e_cafe,12841.69,16,16
+Champions,eletrodomesticos,12159.42,46,41
+Loyal Customers,moveis_sala,11927.67,64,63
+Champions,malas_acessorios,11844.51,66,64
+Others,alimentos,11649.49,220,220
+Loyal Customers,moveis_cozinha_area_de_servico_jantar_e_jardim,11190.21,49,49
+At Risk,eletrodomesticos,10662.11,57,53
+At Risk,moveis_cozinha_area_de_servico_jantar_e_jardim,10416.48,43,43
+Potential Loyalists,eletronicos,10364.27,348,348
+Lost,perfumaria,10253.93,209,209
+Champions,agro_industria_e_comercio,10211.42,20,20
+Loyal Customers,audio,10204.1,45,44
+Champions,construcao_ferramentas_iluminacao,10175.67,53,53
+Potential Loyalists,cool_stuff,10175.55,139,139
+Potential Loyalists,fashion_bolsas_e_acessorios,10078.48,186,185
+At Risk,agro_industria_e_comercio,9882.82,14,14
+Champions,construcao_ferramentas_seguranca,9863.4,28,27
+Loyal Customers,casa_conforto,9535.74,64,64
+Lost,bebes,9478.39,192,191
+Others,bebidas,9438.36,176,175
+Lost,fashion_bolsas_e_acessorios,9426.8,221,221
+Others,moveis_quarto,9296.789999999999,39,36
+Others,fashion_calcados,9246.63,107,107
+Others,construcao_ferramentas_jardim,9155.78,89,89
+Champions,moveis_sala,8835.41,45,42
+Others,livros_tecnicos,8713.74,140,140
+Loyal Customers,construcao_ferramentas_iluminacao,8695.91,58,58
+Lost,cool_stuff,8581.82,171,171
+Loyal Customers,construcao_ferramentas_seguranca,8473.0,34,34
+Champions,sinalizacao_e_seguranca,8375.62,20,20
+At Risk,market_place,8226.63,49,48
+Champions,audio,8193.34,28,28
+Lost,relogios_presentes,8186.42,198,198
+At Risk,livros_interesse_geral,8069.46,64,63
+Others,sinalizacao_e_seguranca,8042.36,64,64
+At Risk,casa_construcao,7891.49,40,40
+At Risk,artes,7794.65,14,14
+At Risk,construcao_ferramentas_construcao,7782.25,33,33
+Loyal Customers,climatizacao,7675.23,43,42
+At Risk,fashion_calcados,7090.21,58,57
+Lost,automotivo,7040.24,185,185
+At Risk,audio,6832.32,55,55
+Loyal Customers,livros_interesse_geral,6809.08,51,50
+Others,alimentos_bebidas,6786.37,123,121
+Loyal Customers,artes,6552.3,60,60
+At Risk,telefonia_fixa,6294.07,22,22
+Champions,livros_interesse_geral,6259.08,23,21
+Loyal Customers,construcao_ferramentas_jardim,6079.34,32,31
+Loyal Customers,alimentos,5791.9800000000005,60,58
+Potential Loyalists,eletrodomesticos,5389.76,116,112
+Champions,construcao_ferramentas_jardim,5150.6,25,24
+Champions,bebidas,5133.69,25,22
+Potential Loyalists,construcao_ferramentas_construcao,5131.79,98,98
+Champions,casa_conforto,5095.4800000000005,31,31
+Potential Loyalists,alimentos,5061.26,99,99
+At Risk,construcao_ferramentas_seguranca,4845.38,16,16
+Champions,climatizacao,4727.28,22,22
+Loyal Customers,construcao_ferramentas_ferramentas,4601.39,20,20
+Lost,eletronicos,4572.5199999999995,169,169
+Others,construcao_ferramentas_ferramentas,4507.18,45,45
+Others,artes,4493.52,62,62
+Others,fashion_underwear_e_moda_praia,4447.44,62,62
+Lost,papelaria,4432.82,95,95
+Potential Loyalists,malas_acessorios,4410.31,69,69
+Potential Loyalists,casa_construcao,4386.82,57,57
+Champions,moveis_cozinha_area_de_servico_jantar_e_jardim,4315.9,19,19
+Champions,telefonia_fixa,4310.88,11,11
+Others,fashion_roupa_masculina,4230.14,50,50
+Lost,consoles_games,4113.79,114,114
+Champions,industria_comercio_e_negocios,4046.7,26,25
+Champions,construcao_ferramentas_ferramentas,3926.94,10,10
+Potential Loyalists,artes,3844.58,45,45
+Potential Loyalists,consoles_games,3823.2799999999997,72,72
+Lost,pet_shop,3806.24,92,92
+At Risk,fashion_roupa_masculina,3755.03,23,21
+Loyal Customers,moveis_quarto,3705.49,21,21
+At Risk,construcao_ferramentas_jardim,3606.21,18,17
+Potential Loyalists,instrumentos_musicais,3592.66,58,58
+Others,tablets_impressao_imagem,3585.44,47,47
+At Risk,alimentos,3555.69,28,25
+Loyal Customers,artigos_de_natal,3541.44,30,30
+Loyal Customers,livros_tecnicos,3539.5099999999998,31,31
+Loyal Customers,bebidas,3350.8,24,23
+At Risk,tablets_impressao_imagem,3319.98,24,24
+At Risk,moveis_quarto,3116.64,16,16
+Champions,musica,3016.22,9,9
+Potential Loyalists,moveis_escritorio,2990.61,34,34
+Champions,moveis_quarto,2922.98,13,12
+At Risk,alimentos_bebidas,2921.59,20,20
+Potential Loyalists,livros_interesse_geral,2911.7599999999998,61,61
+At Risk,construcao_ferramentas_iluminacao,2898.48,11,11
+Lost,malas_acessorios,2771.29,53,53
+At Risk,livros_tecnicos,2704.75,18,18
+Potential Loyalists,livros_tecnicos,2616.27,56,56
+Others,artigos_de_natal,2558.45,51,51
+At Risk,fashion_underwear_e_moda_praia,2520.33,21,21
+Champions,fashion_calcados,2511.58,13,13
+Potential Loyalists,industria_comercio_e_negocios,2485.99,26,26
+Loyal Customers,fashion_calcados,2484.2000000000003,25,25
+Loyal Customers,market_place,2444.44,23,23
+Potential Loyalists,moveis_sala,2370.0699999999997,33,33
+At Risk,dvds_blu_ray,2288.5,5,5
+At Risk,sinalizacao_e_seguranca,2282.19,16,16
+Champions,cine_foto,2276.4700000000003,7,7
+Loyal Customers,alimentos_bebidas,2212.25,16,16
+Champions,alimentos,2211.8,21,21
+Potential Loyalists,construcao_ferramentas_iluminacao,2203.1,29,29
+Champions,portateis_cozinha_e_preparadores_de_alimentos,2078.0,2,2
+Potential Loyalists,eletroportateis,2073.85,41,41
+At Risk,construcao_ferramentas_ferramentas,1975.7,5,5
+Potential Loyalists,casa_conforto,1968.6000000000001,25,25
+At Risk,industria_comercio_e_negocios,1941.25,12,12
+At Risk,bebidas,1803.82,12,12
+Loyal Customers,sinalizacao_e_seguranca,1796.98,20,19
+Lost,market_place,1747.3999999999999,39,39
+Loyal Customers,cine_foto,1702.1200000000001,16,16
+Champions,alimentos_bebidas,1652.44,16,16
+Others,musica,1632.85,17,17
+Potential Loyalists,bebidas,1618.9,43,43
+At Risk,moveis_colchao_e_estofado,1525.78,8,8
+Others,livros_importados,1455.53,26,26
+Others,artigos_de_festas,1453.5900000000001,20,20
+Potential Loyalists,audio,1447.8700000000001,42,42
+Loyal Customers,livros_importados,1427.0,7,7
+At Risk,artigos_de_natal,1388.47,13,13
+Loyal Customers,moveis_colchao_e_estofado,1379.6,15,15
+Others,cine_foto,1362.14,18,18
+Loyal Customers,artigos_de_festas,1336.0,8,8
+Lost,eletrodomesticos,1302.24,39,38
+Others,fashion_roupa_feminina,1289.67,17,17
+Lost,eletroportateis,1236.77,32,32
+Loyal Customers,fashion_underwear_e_moda_praia,1208.09,12,12
+Others,moveis_colchao_e_estofado,1198.0,12,12
+Lost,livros_interesse_geral,1186.17,32,32
+Others,dvds_blu_ray,1169.08,33,33
+Potential Loyalists,fashion_calcados,1144.5,13,13
+Potential Loyalists,telefonia_fixa,1107.17,14,14
+Loyal Customers,portateis_cozinha_e_preparadores_de_alimentos,1097.96,3,3
+Champions,market_place,1088.4,7,7
+Potential Loyalists,climatizacao,1048.49,20,20
+Lost,fashion_roupa_masculina,1015.27,21,21
+Potential Loyalists,cine_foto,1014.64,17,17
+Champions,livros_tecnicos,999.38,7,6
+Potential Loyalists,construcao_ferramentas_seguranca,995.09,17,17
+Potential Loyalists,alimentos_bebidas,972.84,27,27
+Lost,instrumentos_musicais,965.96,23,23
+Potential Loyalists,construcao_ferramentas_jardim,954.39,20,20
+Potential Loyalists,market_place,945.59,19,19
+Lost,telefonia_fixa,940.28,33,33
+Potential Loyalists,agro_industria_e_comercio,893.05,17,17
+Potential Loyalists,construcao_ferramentas_ferramentas,842.85,15,15
+At Risk,artigos_de_festas,841.0,2,2
+Others,fashion_esporte,824.69,11,11
+Loyal Customers,fashion_roupa_masculina,815.3,6,6
+Champions,artes,804.85,9,9
+Lost,audio,801.0699999999999,26,26
+Loyal Customers,la_cuisine,781.0,3,3
+Lost,fashion_calcados,758.9399999999999,20,20
+Potential Loyalists,sinalizacao_e_seguranca,747.59,15,15
+At Risk,musica,737.9,3,3
+At Risk,fashion_esporte,725.67,6,6
+At Risk,la_cuisine,701.99,6,6
+Champions,livros_importados,689.86,5,4
+Potential Loyalists,moveis_cozinha_area_de_servico_jantar_e_jardim,680.47,12,12
+Others,artes_e_artesanato,679.57,9,9
+Champions,pc_gamer,657.0,2,2
+Others,flores,651.28,18,18
+At Risk,portateis_casa_forno_e_cafe,640.99,1,1
+Others,portateis_cozinha_e_preparadores_de_alimentos,637.3499999999999,6,6
+Potential Loyalists,artigos_de_natal,629.21,17,17
+Lost,moveis_cozinha_area_de_servico_jantar_e_jardim,610.0799999999999,14,14
+Champions,artigos_de_festas,564.2,4,4
+At Risk,fashion_roupa_feminina,555.4000000000001,5,5
+Champions,artes_e_artesanato,548.88,3,3
+Champions,fashion_roupa_masculina,538.69,4,4
+Lost,alimentos_bebidas,527.37,20,20
+Potential Loyalists,fashion_underwear_e_moda_praia,526.9,10,10
+Loyal Customers,artes_e_artesanato,517.97,7,5
+Lost,moveis_sala,517.1899999999999,11,11
+Potential Loyalists,livros_importados,510.47,10,10
+Others,casa_conforto_2,508.38,15,14
+Loyal Customers,musica,469.8,3,3
+Lost,alimentos,460.93,13,13
+Loyal Customers,dvds_blu_ray,455.96,5,5
+Potential Loyalists,portateis_casa_forno_e_cafe,447.19,7,7
+Lost,fashion_underwear_e_moda_praia,443.19,11,11
+Others,fraldas_higiene,426.0,10,10
+Lost,climatizacao,425.2,8,8
+Lost,artigos_de_natal,424.08,10,10
+At Risk,pc_gamer,389.97,3,3
+Others,la_cuisine,379.0,3,3
+Potential Loyalists,fraldas_higiene,374.0,9,9
+Lost,casa_conforto,362.69,11,11
+Lost,construcao_ferramentas_construcao,360.56,8,8
+Others,fashion_roupa_infanto_juvenil,349.98,4,4
+At Risk,livros_importados,336.0,2,2
+Loyal Customers,fashion_roupa_feminina,335.83000000000004,3,3
+Others,cds_dvds_musicais,330.0,6,6
+Loyal Customers,fraldas_higiene,315.89,3,3
+Champions,dvds_blu_ray,303.68,4,3
+Lost,fashion_roupa_feminina,280.08,8,8
+At Risk,cine_foto,276.0,4,4
+Lost,bebidas,261.47,7,7
+Others,pc_gamer,259.98,2,2
+Lost,fashion_esporte,259.55,5,5
+Champions,tablets_impressao_imagem,257.8,2,2
+Champions,fraldas_higiene,250.0,2,1
+Lost,casa_construcao,244.63,5,5
+Lost,dvds_blu_ray,241.38,8,8
+Champions,fashion_roupa_feminina,239.85999999999999,3,3
+Lost,tablets_impressao_imagem,209.70000000000002,3,3
+Lost,construcao_ferramentas_jardim,203.81,6,6
+Potential Loyalists,artigos_de_festas,202.5,3,3
+Loyal Customers,fashion_esporte,199.78,3,3
+Champions,artigos_de_natal,196.19,4,4
+Champions,la_cuisine,193.0,1,1
+Lost,flores,185.3,4,4
+At Risk,seguros_e_servicos,183.29,1,1
+Potential Loyalists,eletrodomesticos_2,182.76,5,5
+Lost,livros_tecnicos,181.55,4,4
+At Risk,cds_dvds_musicais,180.0,2,2
+Lost,artes,167.4,5,5
+Champions,fashion_underwear_e_moda_praia,160.0,1,1
+Potential Loyalists,fashion_esporte,159.8,2,2
+Lost,cds_dvds_musicais,155.0,3,3
+Loyal Customers,flores,143.0,2,2
+At Risk,casa_conforto_2,135.79,2,2
+At Risk,fraldas_higiene,134.9,1,1
+Potential Loyalists,musica,132.78,4,4
+Lost,pc_gamer,129.99,1,1
+Potential Loyalists,portateis_cozinha_e_preparadores_de_alimentos,120.32000000000001,2,2
+Lost,moveis_escritorio,114.88999999999999,2,2
+Potential Loyalists,moveis_colchao_e_estofado,110.0,1,1
+Champions,moveis_colchao_e_estofado,110.0,1,1
+Potential Loyalists,flores,107.66,4,4
+Lost,agro_industria_e_comercio,106.19,3,3
+Loyal Customers,tablets_impressao_imagem,105.49000000000001,2,2
+Others,seguros_e_servicos,100.0,1,1
+Potential Loyalists,fashion_roupa_masculina,97.9,2,2
+Loyal Customers,fashion_roupa_infanto_juvenil,89.99,1,1
+Potential Loyalists,dvds_blu_ray,83.99,1,1
+Champions,fashion_roupa_infanto_juvenil,79.98,2,2
+Lost,portateis_casa_forno_e_cafe,71.9,1,1
+Lost,sinalizacao_e_seguranca,70.31,3,3
+Lost,artigos_de_festas,67.9,1,1
+Potential Loyalists,artes_e_artesanato,67.59,4,4
+Loyal Customers,cds_dvds_musicais,65.0,1,1
+Lost,construcao_ferramentas_seguranca,60.699999999999996,3,3
+Lost,cine_foto,59.0,1,1
+Lost,eletrodomesticos_2,55.89,2,2
+Potential Loyalists,tablets_impressao_imagem,50.0,1,1
+Lost,construcao_ferramentas_ferramentas,49.89,2,2
+Lost,musica,44.8,2,2
+Lost,industria_comercio_e_negocios,42.99,1,1
+Loyal Customers,casa_conforto_2,38.7,2,2
+Lost,casa_conforto_2,38.7,3,3
+Potential Loyalists,casa_conforto_2,38.7,2,2
+Potential Loyalists,pcs,34.5,1,1
+At Risk,flores,22.8,1,1
+Lost,moveis_quarto,9.9,1,1

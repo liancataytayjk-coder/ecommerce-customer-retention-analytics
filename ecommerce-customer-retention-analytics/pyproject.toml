@@ -1,0 +1,12 @@
+[project]
+name = "ecommerce-customer-retention-analytics"
+version = "0.1.0"
+description = "Portfolio analytics project for e-commerce customer segmentation, retention, and churn risk."
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.2.0",
+    "numpy>=1.26.0"
+]
+
+[tool.ruff]
+line-length = 100
